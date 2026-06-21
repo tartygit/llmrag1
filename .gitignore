@@ -1,0 +1,17 @@
+target/
+*.class
+.mvn/
+mvnw
+mvnw.cmd
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+*.log
+tiplus_folder/*
+response_folder/*
+archive_folder/*
+!tiplus_folder/.gitkeep
+!response_folder/.gitkeep
+!archive_folder/.gitkeep
