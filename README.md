@@ -7,6 +7,15 @@ This Java web application validates credentials in an Oracle (or H2) database, a
 - **Folder Watching**: Periodically scans `tiplus_folder` for new documents.
 - **Database Integration**: Stores document history and status in `TIPLUS_DOCUMENTS`.
 - **ISO20022 Response**: Generates `pain.002.001.10` compliant XML responses.
+- **AI Labeling (New)**: Weighted consensus algorithm for data labeling quality control, inspired by Scale AI.
+
+## AI Labeling System
+The application now includes a backend for AI data labeling:
+- **Weighted Consensus**: Final labels are determined by worker reputation.
+- **Reputation Tracking**: Workers gain or lose reputation based on their agreement with the crowd.
+- **REST API**: Endpoints for managing workers, tasks, and annotations.
+
+See [WALKTHROUGH.md](WALKTHROUGH.md) for detailed documentation.
 
 ## Setup
 
